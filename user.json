@@ -1,0 +1,18 @@
+{
+    "data": [
+        {
+            "id": 1,
+            "city": "Delhi",
+	    "last_name": "Shinde",
+            "first_name": "Ram",
+            "avatar": "https://reqres.in/img/faces/7-image.jpg"
+        },
+        {
+            "id": 2,
+            "city": "Mumbai",
+            "first_name": "Lindsay",
+            "last_name": "Ferguson",
+            "sallary": "123456"
+        }
+    ]
+}

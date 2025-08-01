@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2024-12-17T16:57:29 IST" name="Default suite" finished-at="2024-12-17T16:57:35 IST" duration-ms="6278">
+    <groups>
+    </groups>
+    <test started-at="2024-12-17T16:57:29 IST" name="Default test" finished-at="2024-12-17T16:57:35 IST" duration-ms="6278">
+      <class name="pojoclassanditsuse.UseOfPojoClassForMultipleData">
+        <test-method signature="useOfPojoClassData()[pri:0, instance:pojoclassanditsuse.UseOfPojoClassForMultipleData@5677323c]" started-at="2024-12-17T16:57:29 IST" name="useOfPojoClassData" finished-at="2024-12-17T16:57:35 IST" duration-ms="6183" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- useOfPojoClassData -->
+      </class> <!-- pojoclassanditsuse.UseOfPojoClassForMultipleData -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>

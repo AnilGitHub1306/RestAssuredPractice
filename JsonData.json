@@ -1,0 +1,39 @@
+{
+    "data": [
+        {
+            "id": 1,
+            "city": "Delhi",
+            "first_name": "Ram",
+            "last_name": "Shinde",
+            "avatar": "https://reqres.in/img/faces/7-image.jpg"
+        },
+        {
+            "id": 2,
+            "city": "Mumbai",
+            "first_name": "Lindsay",
+            "last_name": "Ferguson",
+            "sallary": "123456"
+        },
+        {
+            "id": 3,
+            "city": "Nashik",
+            "first_name": "Tobias",
+            "last_name": "Funke",
+            "sallary": "123457"
+        },
+        {
+            "id": 4,
+            "city": "Pune",
+            "first_name": "Byron",
+            "last_name": "Fields",
+            "sallary": "123458"
+        },
+        {
+            "id": 5,
+            "city": "Bangluru",
+            "first_name": "George",
+            "last_name": "Edwards",
+            "sallary": "123459"
+        } 
+    ]
+}
